@@ -1,1 +1,6 @@
-D1PlaywrightClass files 
+//D1PlaywrightClass files 
+def test_firstProgram():
+	print("Hello")
+	
+def test_firstProgram():
+	print("Good Morning")
